@@ -1,0 +1,6 @@
+/out/
+node_modules/
+wallet.json
+*.tar.gz
+*.log
+.DS_Store

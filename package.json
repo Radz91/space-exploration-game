@@ -1,0 +1,12 @@
+{
+  "name": "stellar-drift",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Stellar Drift — an original offline 2D space-exploration game.",
+  "license": "MIT",
+  "scripts": {
+    "serve": "node serve.ts",
+    "build": "node main.ts"
+  }
+}
